@@ -23,7 +23,8 @@ a{color:var(--rose)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 header{padding:16px 0;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-header img{height:96px;width:auto}
+header img{height:120px;width:auto}
+p,li,h4,span,summary{text-wrap:pretty} h1,h2,h3{text-wrap:balance}
 header nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
 header nav a{color:var(--text);text-decoration:none}
 header nav a:hover{color:var(--gold)}
@@ -82,10 +83,22 @@ footer img{height:56px;width:56px}
 .founder h3{margin:0;font-size:26px} .founder .t{color:var(--coral);margin:2px 0 8px} .founder p{margin:0;color:var(--muted);max-width:640px}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
 .faq summary{color:var(--text)} .faq p{color:var(--muted);margin:10px 0 0}
+.meaning{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:18px 0}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:4px solid var(--c)}
+.mcard .w{font-size:30px;font-weight:700;color:var(--c);margin:0 0 4px;letter-spacing:-.01em}
+.mcard p{margin:0;color:var(--muted)} .mcard ul{color:var(--muted);margin-top:8px} .mcard li b{color:var(--text)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin:18px 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.panel h3{margin:0 0 4px;color:var(--coral);font-weight:600;font-size:22px} .panel .k{color:var(--muted);margin:0 0 12px}
+.panel ul{list-style:none;padding:0} .panel li{padding:10px 0;border-top:1px solid var(--line)} .panel li b{display:block;color:var(--text)} .panel li span{color:var(--muted)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:18px 0}
+.rule-card{background:var(--surface2);border-radius:12px;padding:18px} .rule-card b{display:block;color:var(--gold);font-size:28px;line-height:1} .rule-card h4{margin:8px 0 4px;font-size:17px} .rule-card p{margin:0;color:var(--muted)}
+.mv{display:flex;flex-wrap:wrap;gap:12px 40px;margin:8px 0 4px} .mv div b{color:var(--gold);letter-spacing:.14em;font-size:12px;display:block} .mv div span{font-size:19px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px} .btn.ghost{background:transparent;border:1px solid var(--cyan);color:var(--cyan)} .btn.ghost:hover{background:rgba(0,210,229,.1)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a href="index.html"><img src="assets/dashrite-logo.png" alt="DashRite Advisory: Built RITE! Be A Champion By Design"></a><nav><a href="index.html">Home</a><a href="what-we-offer.html">What We Do</a><a href="about.html">About</a><a href="founder.html">Tribe</a><a href="services.html">Services</a><a href="brand.html">Brand</a><a href="industries.html">Industries</a><a href="states.html">Where We Work</a><a href="pricing.html">How We Work</a><a href="learning.html">Learning</a><a href="dash.html">Dash</a><a href="contact.html">Contact</a><a href="news-events.html">News and Events</a></nav></div></header>
+<header><div class="wrap"><a href="index.html"><img src="assets/now-hiring/dashrite-logo-card.png" alt="DashRite Advisory: Built RITE! Be A Champion By Design"></a><nav><a href="index.html">Home</a><a href="what-we-offer.html">What We Do</a><a href="about.html">About</a><a href="founder.html">Tribe</a><a href="services.html">Services</a><a href="brand.html">Brand</a><a href="industries.html">Industries</a><a href="states.html">Where We Work</a><a href="pricing.html">How We Work</a><a href="learning.html">Learning</a><a href="dash.html">Dash</a><a href="contact.html">Contact</a><a href="news-events.html">News and Events</a></nav></div></header>
 <main class="wrap">
 <section class="hero">
   <p class="eyebrow">Now hiring · Dash Fractionals by DashRite Advisory</p>
@@ -94,9 +107,35 @@ footer img{height:56px;width:56px}
   <p class="lead">Plug senior-level leadership into a business at a fraction of the cost. We are looking for proven operators who step in, build the strategy, structure and accountability that grow revenue, and leave systems that keep growing long after they are gone.</p>
   <p class="sub">Six seats are open. Each one is an independent contractor (1099) engagement: you run your own practice, and DashRite places you with small and mid-sized businesses that need your seat a set number of days each month.</p>
   <div class="badges"><span class="badge">Independent contractor (1099)</span><span class="badge">Paid per engagement</span><span class="badge">Remote and on-site</span><span class="badge">Apply by email</span></div>
+  <div class="hero-cta"><a class="btn" href="#seats">See the six open seats</a><a class="btn ghost" href="#watch">Watch the video</a><a class="btn ghost" href="#apply">How to apply</a></div>
   <div class="chips"><a class="chip" href="#cro"><b>CRO</b> Fractional Chief Revenue Officer</a><a class="chip" href="#cmo"><b>CMO</b> Fractional Chief Marketing Officer</a><a class="chip" href="#coo"><b>COO</b> Fractional Chief Operating Officer</a><a class="chip" href="#cfo"><b>CFO</b> Fractional Chief Financial Officer</a><a class="chip" href="#chro"><b>CHRO</b> Fractional Chief Human Resources Officer</a><a class="chip" href="#cto"><b>CTO</b> Fractional Chief Technology Officer</a></div>
-  <div class="video"><video controls playsinline preload="metadata" poster="assets/now-hiring/video-poster.jpg"><source src="assets/now-hiring/fractional-leadership.mp4" type="video/mp4">Your browser does not play this video. <a href="assets/now-hiring/fractional-leadership.mp4">Download it here.</a></video></div>
+  <div class="video" id="watch"><video controls playsinline preload="metadata" poster="assets/now-hiring/video-poster.jpg"><source src="assets/now-hiring/fractional-leadership.mp4" type="video/mp4">Your browser does not play this video. <a href="assets/now-hiring/fractional-leadership.mp4">Download it here.</a></video></div>
 </section>
+<h2 class="section-title">What DashRite means</h2>
+<p class="sub">The name is our promise, and every letter of it was chosen on purpose. Fast and right are not a trade-off here.</p>
+<div class="meaning">
+  <div class="mcard" style="--c:var(--cyan)"><p class="w">Dash</p><p>Forward motion: the sprint, and a flat refusal to let good work take six months. It is drawn into our mark. The arrow between the words is the dash.</p></div>
+  <div class="mcard" style="--c:var(--rose)"><p class="w">Rite</p><p>Spelled that way on purpose, and it carries three meanings at once:</p><ul><li><b>Right:</b> correct, verified, numbers a business can bet on.</li><li><b>A rite:</b> a disciplined practice, done the proper way every time.</li><li><b>RITE:</b> Respect, Integrity, Teamwork and Excellence, the code we run on.</li></ul></div>
+  <div class="mcard" style="--c:var(--gold)"><p class="w">Advisory</p><p>Our seat at the table: senior counsel to the person who owns the decision, accountable for judgement as well as deliverables.</p></div>
+</div>
+<div class="mv"><div><b>MISSION</b><span>To leave a business run better than how we found it.</span></div><div><b>VISION</b><span>Speed without chaos, at every size.</span></div></div>
+<h2 class="section-title">Why work with DashRite</h2>
+<p class="sub">Whether you lead the seat or own the business, you get the same standard: real findings, clear ownership and work that outlasts the engagement.</p>
+<div class="two">
+  <div class="panel"><h3>For fractional leaders</h3><p class="k">Why operators join our bench</p><ul>
+    <li><b>We bring the client and the scope</b><span>We find the business, write the Statement of Work and agree the outcomes before your first day.</span></li>
+    <li><b>You run your own practice</b><span>An independent contractor (1099) seat: you set the days you can commit and keep your other clients.</span></li>
+    <li><b>The structure comes with you</b><span>A seat toolkit, a scorecard and a facilitator back every placement, so your work lands and lasts.</span></li>
+    <li><b>A bench that holds one standard</b><span>Peers across six seats who work the same way: respect, integrity, teamwork and excellence.</span></li>
+    <li><b>Work you are proud to leave behind</b><span>You build the teams, structure and systems that keep a business growing long after you are gone.</span></li>
+  </ul></div>
+  <div class="panel"><h3>For the businesses we serve</h3><p class="k">What our clients count on</p><ul>
+    <li><b>A free evaluation first</b><span>Real findings, a scope in writing and one fixed price. Nothing moves until the owner decides.</span></li>
+    <li><b>Numbers you can bet on</b><span>Every figure derived, sourced and dated, or stated plainly as unknown.</span></li>
+    <li><b>Senior leadership, sized to fit</b><span>A proven executive in the seat a set number of days a month, at a fraction of the full-time cost.</span></li>
+    <li><b>The tools stay with you</b><span>We dig to the real cause, put the fix in place and build systems the team runs on its own.</span></li>
+  </ul></div>
+</div>
 <h2 class="section-title">Why fractional leadership works</h2>
 <p class="sub">Most growing businesses need senior leadership long before they can afford it full time. Fractional leaders close that gap.</p>
 <div class="why">
@@ -111,7 +150,7 @@ footer img{height:56px;width:56px}
   <div class="step"><b>STEP 02</b><h4>We place</h4><p>We match you with a client, write the Statement of Work and set the outcomes before day one.</p></div>
   <div class="step"><b>STEP 03</b><h4>We support</h4><p>A facilitator, the seat toolkit and a scorecard back you through every engagement, so the work lands and lasts.</p></div>
 </div>
-<h2 class="section-title">The open seats</h2>
+<h2 class="section-title" id="seats">The open seats</h2>
 
 <article class="seat" id="cro">
   <div class="seat-head">
@@ -230,6 +269,20 @@ footer img{height:56px;width:56px}
 <h2 class="section-title">How the engagement works</h2>
 <p class="sub">These are independent contractor seats, not employment. Final terms are set in a written agreement and a Statement of Work for each placement.</p>
 <div class="terms"><div class="term"><h4>1099 contractor</h4><p>You are engaged by DashRite Advisory LLC as an independent contractor, not an employee. There are no W-2 wages, benefits or paid time off.</p></div><div class="term"><h4>You run your own business</h4><p>You decide how, when and where the work gets done to deliver the outcomes written into each client&#x27;s Statement of Work.</p></div><div class="term"><h4>Paid per engagement</h4><p>Fees are set per client placement in a written Statement of Work and discussed at interview. You invoice DashRite Advisory, and a Form 1099-NEC is issued at year end where required.</p></div><div class="term"><h4>Your own tools and cover</h4><p>You supply your own equipment and workspace and carry your own business insurance. An LLC or registered business is preferred.</p></div><div class="term"><h4>Free to serve others</h4><p>You may serve other clients at the same time, subject to the confidentiality and conflict-of-interest terms in your agreement.</p></div><div class="term"><h4>Placed and supported</h4><p>DashRite finds the client, writes the Statement of Work, and backs you with the seat toolkit, the scorecard and a facilitator.</p></div></div>
+<h2 class="section-title">The code we work by</h2>
+<p class="sub">Respect, Integrity, Teamwork, Excellence: four values that spell our name, and the rules every DashRite leader brings to the seat.</p>
+<div class="why">
+  <div><h4><span class="dot" style="background:var(--rose)"></span>Respect</h4><p>Honor the owner, the team, and the truth the numbers carry.</p></div>
+  <div><h4><span class="dot" style="background:var(--gold)"></span>Integrity</h4><p>Every figure derived, sourced and dated, or stated plainly as unknown.</p></div>
+  <div><h4><span class="dot" style="background:var(--cyan)"></span>Teamwork</h4><p>Disagreement welcomed, because an echo is not a team.</p></div>
+  <div><h4><span class="dot" style="background:var(--coral)"></span>Excellence</h4><p>Build it fast, build it right, build it so it outlasts us.</p></div>
+</div>
+<div class="rules">
+  <div class="rule-card"><b>1</b><h4>Earn your audience</h4><p>Credibility is built, never claimed.</p></div>
+  <div class="rule-card"><b>2</b><h4>Infect people with your fire</h4><p>Conviction spreads faster than instruction.</p></div>
+  <div class="rule-card"><b>3</b><h4>Find your aspiration</h4><p>Know the win worth chasing.</p></div>
+  <div class="rule-card"><b>4</b><h4>Never stop building Rite</h4><p>Correct today, correct every time.</p></div>
+</div>
 <h2 class="section-title">Meet the founder</h2>
 <div class="founder"><img src="assets/now-hiring/founder.jpg" alt="Timothy A. Edick, CEO and Founder, DashRite Advisory LLC"><div><h3>Timothy A. Edick</h3><p class="t">CEO and Founder · DashRite Advisory LLC</p><p>A national-level, multi-team leader across sales, staffing, operations and workforce development, who builds the teams, structure and systems that keep a business growing. Every fractional leader on the DashRite bench works to one standard: respect, integrity, teamwork and excellence.</p></div></div>
 <section class="faq">
@@ -240,9 +293,10 @@ footer img{height:56px;width:56px}
 <details><summary>Do I need an LLC?</summary><p>An LLC or registered business is preferred, not required. You carry your own business insurance and supply your own equipment.</p></details>
 <details><summary>Can I keep my other clients?</summary><p>Yes, subject to the confidentiality and conflict-of-interest terms in your agreement.</p></details>
 <details><summary>Who are the clients?</summary><p>Small and mid-sized businesses in Florida and across the country that need senior leadership a set number of days each month.</p></details>
+<details><summary>What does DashRite mean?</summary><p>Dash is forward motion. Rite means right (correct and verified), a rite (a disciplined practice done properly every time) and RITE: Respect, Integrity, Teamwork and Excellence. Advisory is our seat at the table. Put together: fast and right, built to last.</p></details>
 <details><summary>What happens after I apply?</summary><p>We review every application. Shortlisted operators meet Tim Edick, Founder and CEO, for a seat interview.</p></details>
 </section>
-<section class="how">
+<section class="how" id="apply">
 <h2 class="section-title">How to apply</h2>
 <ol>
 <li>Choose your seat above and select <b>Apply for this seat</b>. Your email opens with the subject line filled in.</li>
