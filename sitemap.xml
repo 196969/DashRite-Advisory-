@@ -22,12 +22,12 @@
   </url>
   <url>
     <loc>https://dashriteadvisory.com/services.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dashriteadvisory.com/brand.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://dashriteadvisory.com/states.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://dashriteadvisory.com/news-events.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -97,7 +97,7 @@
   </url>
   <url>
     <loc>https://dashriteadvisory.com/ready-to-help.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -123,6 +123,16 @@
   <url>
     <loc>https://dashriteadvisory.com/now-hiring.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dashriteadvisory.com/people-hr.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dashriteadvisory.com/hr-check.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
